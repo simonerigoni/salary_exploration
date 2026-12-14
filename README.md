@@ -6,7 +6,7 @@
 
 The idea is to automatically search on [payscale.com](https://www.payscale.com/) the salary for a list of jobs in different countries and visualize the results with a Dash web application.
 
-## Software and libraries
+## Software and Libraries
 
 This project uses Python 3.15 and the most important packages are:
 
@@ -35,7 +35,7 @@ uv run pre-commit run --all-files
 uv run pytest
 ```
 
-## Code quality
+## Code Quality
 
 Code quality is maintained through automated checks and linting using pre-commit.
 
@@ -124,7 +124,7 @@ Using the dropdown menu it is possible to select the exploration to visualize.
 
 In the [TODO.md](TODO.md) file you can find the list of tasks and ongoing activities.
 
-## Licensing and acknowledgements
+## Licensing and Acknowledgements
 
 Have a look at [LICENSE.md](LICENSE.md) and many thanks to [payscale.com](https://www.payscale.com/) for the data. Payscale offers a wide variety of products and services in compensation technology. Check it out.
 
