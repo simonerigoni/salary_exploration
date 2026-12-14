@@ -28,7 +28,7 @@ EXTERNAL_STYLESHEETS = [
 ]
 
 
-def create_app() -> dash.Dash:
+def _create_app() -> dash.Dash:
     """Create the app: a navigation bar, an exploration picker and the salary graph."""
     app = dash.Dash(__name__, external_stylesheets=EXTERNAL_STYLESHEETS)
     app.layout = dash.html.Div(
@@ -89,4 +89,4 @@ def _header(explorations: list[str]) -> dash.html.Div:
 
 
 if __name__ == "__main__":
-    create_app().run(debug=True)
+    _create_app().run(debug=True)

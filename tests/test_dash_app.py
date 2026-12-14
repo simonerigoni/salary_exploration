@@ -31,7 +31,7 @@ def _find(component, component_id):
 
 
 def test_create_app_selects_the_last_exploration(project_folder):
-    app = dash_app.create_app()
+    app = dash_app._create_app()
 
     assert isinstance(app, dash.Dash)
     dropdown = _find(app.layout, "dropdown")
