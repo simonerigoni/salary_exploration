@@ -1,3 +1,6 @@
+# Config
+#
+# python -m salary_exploration.config
 """Project constants: folders, filenames and the default search."""
 
 from pathlib import Path
@@ -34,3 +37,22 @@ DEFAULT_JOBS_SEARCH = [
 
 # Seconds to wait between browser steps, so pages can load and we stay gentle with the sites.
 SLEEP_TIME = 5
+
+
+if __name__ == "__main__":
+    print("Config")
+    print(f"{DATA_FOLDER = }")
+    print(f"{SEARCH_FOLDER = }")
+    print(f"{COUNTRY_JOB_SALARY_FILENAME = }")
+    print(f"{COUNTRY_JOB_SALARY_TRANSFORMED_FILENAME = }")
+    print(f"{COUNTRIES_FILENAME = }")
+    print(f"{JOBS_FILENAME = }")
+    print(f"{COUNTRY_CODE_COUNTRIES_FILENAME = }")
+    print(f"{DATETIME_FORMAT = }")
+    print(f"{DEFAULT_COUNTRY_SEARCH = }")
+    print(f"{DEFAULT_COUNTRIES_SEARCH = }")
+    print(f"{DEFAULT_JOB_SEARCH = }")
+    print(f"{DEFAULT_JOBS_SEARCH = }")
+    print(f"{SLEEP_TIME = }")
+else:
+    pass
