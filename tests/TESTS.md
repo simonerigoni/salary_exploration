@@ -20,7 +20,7 @@ From the root of the repository, after `uv sync`:
 - `tests/test_extract.py`: the country codes are read from the cache or scraped and cached, the missing data folder, parsing the country codes, and an unknown country gives no salary.
 - `tests/test_transform.py`: converting the local currency to euro, including missing values, and transforming the salary file: missing file, non-CSV file, existing output, euro rows, missing salaries and string paths.
 
-`tests/test_config.py` also has an `if __name__ == "__main__":` block, which is tested too.
+`src/salary_exploration/config.py` also has an `if __name__ == "__main__":` block, which is tested too.
 
 ## Fixtures
 
