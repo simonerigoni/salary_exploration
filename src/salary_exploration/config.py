@@ -5,6 +5,8 @@
 
 from pathlib import Path
 
+PROJECT_NAME = "salary_exploration"
+
 # Folders are relative to the project folder, where the commands are run from.
 DATA_FOLDER = Path("data")
 SEARCH_FOLDER = Path("search")
@@ -41,6 +43,7 @@ SLEEP_TIME = 5
 
 if __name__ == "__main__":
     print("Config")
+    print(f"{PROJECT_NAME = }")
     print(f"{DATA_FOLDER = }")
     print(f"{SEARCH_FOLDER = }")
     print(f"{COUNTRY_JOB_SALARY_FILENAME = }")
