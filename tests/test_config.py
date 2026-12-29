@@ -8,6 +8,7 @@ from salary_exploration import config
 
 # Printed by `python -m salary_exploration.config`, in definition order.
 CONSTANTS = [
+    "PROJECT_NAME",
     "DATA_FOLDER",
     "SEARCH_FOLDER",
     "COUNTRY_JOB_SALARY_FILENAME",
